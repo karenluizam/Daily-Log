@@ -45,11 +45,12 @@ namespace UserName.Models
             }
         }
 
-        public void IsUserBirthday()
+        public void ShowBirthdayMessage()
         {
-            if(Birthday == DateTime.Today)
+            DateTime today = DateTime.Today;
+            if(Birthday.Day == today.Day && Birthday.Month == today.Month)
             {
-                Console.WriteLine($"Today is {Birthday}! It's your birthday! HAPPY BIRTHDAY!! :D");
+                Console.WriteLine($"Today is {today:d}! It's your birthday! HAPPY BIRTHDAY!! :D");
             }
             else
             {

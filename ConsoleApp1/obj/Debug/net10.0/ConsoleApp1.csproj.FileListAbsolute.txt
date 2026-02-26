@@ -12,3 +12,4 @@ D:\DOCS D\Estudos\Csharp\revisaoA\ConsoleApp1\obj\Debug\net10.0\refint\ConsoleAp
 D:\DOCS D\Estudos\Csharp\revisaoA\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.pdb
 D:\DOCS D\Estudos\Csharp\revisaoA\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.genruntimeconfig.cache
 D:\DOCS D\Estudos\Csharp\revisaoA\ConsoleApp1\obj\Debug\net10.0\ref\ConsoleApp1.dll
+D:\DOCS D\Estudos\Csharp\revisaoA\ConsoleApp1\obj\Debug\net10.0\ConsoleApp1.sourcelink.json
